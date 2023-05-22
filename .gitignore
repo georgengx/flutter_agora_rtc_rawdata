@@ -1,7 +1,6 @@
 .DS_Store
 .dart_tool/
 .idea
-.vscode
 *.iml
 gitpull.sh
 gitpush.sh
@@ -57,3 +56,5 @@ android/.cxx
 **/ios/ServiceDefinitions.json
 **/ios/Runner/GeneratedPluginRegistrant.*
 android/gradle/wrapper/gradle-wrapper.properties
+config.bat
+node_modules
